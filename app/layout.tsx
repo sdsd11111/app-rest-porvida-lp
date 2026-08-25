@@ -77,6 +77,7 @@ const softwareSchema = {
     "Sistema para restaurantes que organiza pedidos, comandas de cocina, inventario y fidelización de clientes en 3 clics.",
   "offers": {
     "@type": "Offer",
+    "price": "600",
     "priceCurrency": "USD"
   },
   "brand": {
@@ -103,6 +104,38 @@ const faqSchema = {
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Clic 1: el mesero registra el pedido. Clic 2: el sistema descuenta el inventario automáticamente según la receta del plato. Clic 3: se activa el proceso de fidelización con el cliente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta el sistema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "$600 por la instalación y el primer año completo. A partir del segundo año, la renovación es de $150 anuales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo pagar en cuotas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, el pago inicial de $600 se puede financiar hasta en 12 cuotas con tarjeta a través de Payphone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué incluye la renovación de $150?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hosting, dominio y mantenimiento del sistema. No pagas nada aparte durante ese año."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay algún cobro mensual?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Solo hay dos pagos: el inicial (financiable) y la renovación anual."
       }
     },
     {

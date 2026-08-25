@@ -87,6 +87,12 @@ export default function Navbar() {
             Tiempos
           </a>
           <a
+            href="#precios"
+            className="text-[13px] font-semibold text-primary hover:text-primary-hover transition-colors"
+          >
+            Precios
+          </a>
+          <a
             href="#faq"
             className="text-[13px] font-semibold text-white/70 hover:text-white transition-colors"
           >
@@ -162,6 +168,13 @@ export default function Navbar() {
               className="text-sm font-semibold text-white/80 hover:text-white py-1.5"
             >
               Tiempos de entrega
+            </a>
+            <a
+              href="#precios"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-sm font-bold text-primary hover:text-primary-hover py-1.5"
+            >
+              Precios y Financiación
             </a>
             <a
               href="#faq"

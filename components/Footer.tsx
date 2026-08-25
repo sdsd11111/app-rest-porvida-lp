@@ -50,6 +50,9 @@ export default function Footer() {
             <a href="#tiempos" className="hover:text-white transition-colors">
               Tiempos
             </a>
+            <a href="#precios" className="text-primary hover:text-primary-hover transition-colors font-bold">
+              Precios
+            </a>
             <a href="#faq" className="hover:text-white transition-colors">
               FAQ
             </a>

@@ -4,37 +4,66 @@ import React, { useState } from "react";
 import { HelpCircle, ChevronDown } from "lucide-react";
 
 const faqs = [
+  // General FAQs
   {
     q: "¿Qué es Pide, Sirve, Vuelve?",
     a: "Es un sistema para restaurantes que organiza el pedido, el inventario y la fidelización de clientes en 3 clics, sin necesitar capacitación larga ni mantenimiento técnico.",
+    category: "General",
   },
   {
     q: "¿Cómo funciona el sistema de 3 clics?",
     a: "Clic 1: el mesero registra el pedido. Clic 2: el sistema descuenta el inventario automáticamente según la receta del plato. Clic 3: se activa el proceso de fidelización con el cliente.",
+    category: "General",
+  },
+  {
+    q: "¿Cuánto cuesta el sistema?",
+    a: "$600 por la instalación y el primer año completo. A partir del segundo año, la renovación es de $150 anuales.",
+    category: "Precios",
+  },
+  {
+    q: "¿Puedo pagar en cuotas?",
+    a: "Sí, el pago inicial de $600 se puede financiar hasta en 12 cuotas con tarjeta a través de Payphone.",
+    category: "Precios",
+  },
+  {
+    q: "¿Qué incluye la renovación de $150?",
+    a: "Hosting, dominio y mantenimiento del sistema. No pagas nada aparte durante ese año.",
+    category: "Precios",
+  },
+  {
+    q: "¿Hay algún cobro mensual?",
+    a: "No. Solo hay dos pagos: el inicial (financiable) y la renovación anual.",
+    category: "Precios",
   },
   {
     q: "¿Necesito capacitación para usarlo?",
     a: "No. Cualquier persona del restaurante lo usa con un clic, sin curva de aprendizaje larga.",
+    category: "General",
   },
   {
     q: "¿Necesito personal técnico para mantenerlo?",
     a: "No, el mantenimiento está incluido dentro del servicio.",
+    category: "General",
   },
   {
     q: "¿Sirve para restaurantes pequeños o solo grandes cadenas?",
     a: "Sirve para ambos: se adapta al número de mesas y platos del negocio.",
+    category: "General",
   },
   {
     q: "¿Cómo ayuda a que los clientes vuelvan?",
     a: "El tercer clic está diseñado para cerrar la experiencia del cliente y generar que regrese, no solo que pague y se vaya.",
+    category: "General",
   },
   {
     q: "¿Incluye menú digital y sitio web?",
     a: "Sí, tu carta con fotos, precios y disponibilidad queda lista para que el cliente la vea desde su celular.",
+    category: "General",
   },
   {
     q: "¿Cuánto tiempo toma implementarlo?",
     a: "Depende de qué tan organizada tengas la información: desde 2 horas hasta 5 días si hay que levantar todo desde cero.",
+    category: "General",
   },
 ];
 
@@ -81,10 +110,15 @@ export default function FaqSection() {
                 aria-expanded={openIndex === i}
               >
                 <span
-                  className={`text-sm sm:text-base font-bold transition-colors ${
+                  className={`text-sm sm:text-base font-bold transition-colors flex items-center gap-2 ${
                     openIndex === i ? "text-white" : "text-white/70"
                   }`}
                 >
+                  {faq.category === "Precios" && (
+                    <span className="text-[10px] font-black uppercase tracking-wider text-primary bg-primary/10 px-2 py-0.5 rounded-md shrink-0">
+                      Precios
+                    </span>
+                  )}
                   {faq.q}
                 </span>
                 <ChevronDown

@@ -6,6 +6,7 @@ import ThreeClicksDemo from "@/components/ThreeClicksDemo";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import DifferentiatorSection from "@/components/DifferentiatorSection";
 import DeliveryTimeline from "@/components/DeliveryTimeline";
+import PricingSection from "@/components/PricingSection";
 import CtaSection from "@/components/CtaSection";
 import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
@@ -23,6 +24,7 @@ export default function Home() {
         <WhyChooseUs />
         <DifferentiatorSection />
         <DeliveryTimeline />
+        <PricingSection />
         <CtaSection />
         <FaqSection />
       </main>
